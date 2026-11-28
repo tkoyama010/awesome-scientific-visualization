@@ -20,6 +20,7 @@ Contributions _very welcome_ but first see [Contributing](CONTRIBUTING.md).
 - [Astronomy](#astronomy)
 - [Geoscience](#geoscience)
 - [VTK](#vtk)
+- [Statistical & Publication Plotting](#statistical--publication-plotting)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -36,3 +37,7 @@ Contributions _very welcome_ but first see [Contributing](CONTRIBUTING.md).
 
 - [PyVista](https://github.com/pyvista/pyvista) - 3D plotting and mesh analysis through a streamlined interface for the Visualization Toolkit (VTK).
 - [vedo](https://github.com/marcomusy/vedo) - A python module for scientific analysis of 3D data based on VTK and Numpy.
+
+## Statistical & Publication Plotting
+
+- [publication-figure-starter](https://github.com/alcyonecraft/publication-figure-starter) - Print-calibrated Matplotlib starter templates (subgroup forest plot and paired slopegraph) with >=7 pt typography and TrueType vector PDF export.
