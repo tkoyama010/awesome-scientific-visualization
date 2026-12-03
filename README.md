@@ -31,6 +31,7 @@ Contributions _very welcome_ but first see [Contributing](CONTRIBUTING.md).
 
 - [GeoVista](https://github.com/bjlittle/geovista) - Cartographic rendering and mesh analytics powered by PyVista.
 - [PureJsImage](https://github.com/a-r-d/PureJsImage) – Zero-dependency TypeScript image and scientific raster library with browser demos for GeoTIFF, COG, OME-Zarr, and whole-slide data
+- [Play Size Comparison](https://playsizecomparison.com/country-size-comparison-game) - Interactive Lambert Azimuthal Equal-Area (LAEA) country and 3D real-world metric scale explorer backed by a CC0 269-item dataset ([GitHub](https://github.com/soler-yang/real-world-scale-247)).
 
 ## VTK
 
